@@ -1,0 +1,51 @@
+body {
+  background-color: #90ff90; /* Yashil fon */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.container {
+  text-align: center;
+}
+
+.title {
+  background-color: #0047ab; /* Moviy */
+  color: white;
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.traffic-light {
+  background-color: black;
+  width: 120px;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 0 auto;
+}
+
+.light {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin: 15px auto;
+  border: 2px solid green;
+}
+
+.red {
+  background-color: red;
+}
+
+.yellow {
+  background-color: yellow;
+}
+
+.green {
+  background-color: #00cc44;
+}
